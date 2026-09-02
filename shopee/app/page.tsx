@@ -15,13 +15,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-
-// --- Helper function for SEO-friendly URLs ---
-const slugify = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, "")
-    .replace(/\s+/g, "-");
+import { slugify } from "@/lib/utils";
 
 // --- 1. SHOPEE MALL COMPONENT (HOVER EFFECTS REMOVED) ---
 function ShopeeMallSection() {
